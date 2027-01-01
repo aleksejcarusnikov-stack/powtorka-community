@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" fill="none">
+  <title>Открытый блокнот и польские карточки</title>
+  <defs>
+    <linearGradient id="moon" x1="185" y1="28" x2="263" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D2E0FF"/><stop offset="1" stop-color="#8FAADB"/>
+    </linearGradient>
+    <linearGradient id="page" x1="148" y1="111" x2="269" y2="236" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8E9"/><stop offset="1" stop-color="#E9E8ED"/>
+    </linearGradient>
+  </defs>
+  <circle cx="217" cy="145" r="115" fill="url(#moon)" opacity=".37"/>
+  <path d="M92 229c20-12 63-17 127-17 63 0 108 7 125 20-20 13-65 19-127 19-61 0-105-7-125-22Z" fill="#192E57" opacity=".34"/>
+  <g stroke="#ECF1FF" stroke-linecap="round" stroke-width="2.4" opacity=".9">
+    <path d="M125 54v15m-7.5-7.5h15M324 90v15m-7.5-7.5h15M305 40v9m-4.5-4.5h9"/>
+    <path d="M274 55c0 3-2 5-5 5m5-5c0 3 2 5 5 5m-5 5c0-3-2-5-5-5m5 5c0-3 2-5 5-5"/>
+  </g>
+  <g transform="rotate(13 243 97)">
+    <rect x="202" y="52" width="84" height="91" rx="13" fill="#2B4574" opacity=".45"/>
+    <rect x="197" y="49" width="84" height="91" rx="13" fill="#B8CBF3" stroke="#E7EEFF" stroke-width="2"/>
+    <path d="M228 96h24m-3-19-20 41m6-4c-4 4-9 5-14 3" stroke="#2B4574" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="263" cy="68" r="3" fill="#536DA6"/>
+  </g>
+  <g transform="rotate(-13 181 116)">
+    <rect x="144" y="65" width="75" height="99" rx="14" fill="#2B4574" opacity=".45"/>
+    <rect x="140" y="62" width="75" height="99" rx="14" fill="#F6D6A9" stroke="#FFECCA" stroke-width="2"/>
+    <path d="M160 87h30m-30 12h38m-38 12h23" stroke="#9D6B47" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <path d="M100 151c36-12 66-4 111 19 39-30 70-35 104-31l13 73c-43-3-80 6-117 32-35-20-74-26-119-18l8-75Z" fill="#243F6B" stroke="#CAD9FF" stroke-width="2.3" stroke-linejoin="round"/>
+  <path d="M109 139c34-12 69-3 102 23 37-30 67-36 101-26l9 65c-39-5-75 7-110 32-32-24-68-33-111-21l9-73Z" fill="url(#page)" stroke="#E6EEFF" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M211 162v70m-87-72c25-4 50 2 72 17m-73 1c25-4 50 3 73 17m-74 0c26-3 50 4 73 16m28-31c19-14 40-22 60-24m-60 41c16-12 33-19 53-23" stroke="#91A3C4" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="m285 145 11-2 7 61-7-8-7 11-4-62Z" fill="#AC554E"/>
+  <path d="M246 250c10 2 27 1 36-4" stroke="#C9D8F7" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+  <circle cx="109" cy="108" r="2.6" fill="#F6D6A9"/>
+  <circle cx="324" cy="130" r="2.5" fill="#F6D6A9"/>
+</svg>

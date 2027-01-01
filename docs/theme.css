@@ -1,0 +1,43 @@
+/* Evening-paper theme. Keep --red as the existing semantic accent token. */
+:root{--ink:#212c46;--muted:#4e5e77;--red:#334f93;--line:#dce4f1;--paper:#f2f5fb;--paper-card:#fbfcff;--soft-blue:#e7edf9;--soft-ink:#2f477e;--warm-paper:#fff2e1}
+nav{background:#fbfcff}
+nav button.current{color:#2e4788}
+.hero,.panel,.row,.list,.metrics{background:var(--paper-card)}
+.hero{background:#304878;color:#fff;isolation:isolate;border-radius:26px;box-shadow:0 10px 24px #263b671e}
+.hero .city{width:63%;max-width:330px;right:-5%;top:23px}
+.hero .intro{min-height:clamp(182px,47vw,225px)}
+.hero .intro .label{color:#ecd9b9}
+.hero .intro h1{max-width:72%;color:#fff}
+.hero .intro p{max-width:54%;color:#ebf0fb}
+.hero>p,.hero .simple{color:#ecf0fa}
+.hero .primary{background:#fff1dc;color:#283658}
+.hero .primary svg{fill:#283658}
+.hero .durations{background:#223760}
+.hero .durations button{color:#e8efff}
+.hero .durations .active{color:#233456;background:#f8faff;box-shadow:none}
+.soft,.sticky .durations{background:var(--soft-blue);color:var(--soft-ink)}
+.tile,.row:nth-child(2) .tile{background:#e5ecfb;color:#334f93}
+.row:nth-child(3) .tile{background:#f9ecd9;color:#6b472b}
+.row:nth-child(4) .tile{background:#e7eaf8;color:#464d82}
+.row:nth-child(5) .tile{background:#eff1e9;color:#45563f}
+.label{color:#4b5c8b}
+.rule,.option:active{background:#e7edf9;color:#2d4370}
+.grammar-hint{background:#f1f5ff;border-color:#dbe4fa}
+.grammar-hint summary,.reader .label,summary{color:#344d81}
+.letters button{background:#e8eef9;color:#304572}
+.hero .primary:focus-visible{outline:2px solid #fff;outline-offset:3px}
+#answer,.grammar-exercise form>input{outline-color:var(--red)}
+.kp-frame{background:var(--paper-card);border-color:var(--line)}
+.kp-open{border-color:var(--line)}
+.face,.words-flip{background:#fff}
+.face.back,.words-flip.words-flipped{background:#edf1ff;border-color:#d5def5}
+.words-quick .words-deck{background:#eaf0fb;border-color:#dae3f5}
+.words-deck,.grammar-topic{background:var(--paper-card)}
+.example{color:var(--muted)}
+.word{text-decoration-color:#6a81b8}
+.word[aria-expanded=true]{background:#e5ebfa}
+#translation{background:#334f93}
+.oral{border-top-color:#a5b4ce}
+@media(min-width:900px){.hero{align-self:start}.hero .city{right:1%;top:28px;width:62%}.hero .intro{min-height:237px}}
+@media(max-width:539px){.hero .city{right:-7%;width:61%;top:35px}}
+@media(max-width:365px){.hero .city{right:-8%;width:57%;top:49px}.hero .intro{min-height:176px}}
